@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>‰«„ ‘—ò  ‘„« |  ÃÂÌ“«  ’‰⁄ Ì</title>
+  <meta name="description" content=" Ê·Ìœ Ê ›—Ê‘  ÃÂÌ“«  ’‰⁄ Ì »« òÌ›Ì  »«·«">
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Vazirmatn, Tahoma, sans-serif; line-height: 1.8; color: #333; background: #f7f9fc; }
+    a { text-decoration: none; color: inherit; }
+    .container { width: 90%; max-width: 1100px; margin: auto; }
+
+    /* Âœ— */
+    header { background: #0b3d91; color: #fff; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+    header .container { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; flex-wrap: wrap; gap: 10px; }
+    .logo { font-size: 1.5rem; font-weight: bold; }
+    nav a { margin: 0 12px; transition: .3s; }
+    nav a:hover { color: #ffc107; }
+
+    /* »Œ‘ «’·Ì */
+    .hero { background: linear-gradient(135deg, #0b3d91, #1e88e5); color: #fff; text-align: center; padding: 100px 20px; }
+    .hero h1 { font-size: 2.3rem; margin-bottom: 15px; }
+    .hero p { font-size: 1.1rem; margin-bottom: 30px; opacity: .9; }
+    .btn { display: inline-block; background: #ffc107; color: #222; padding: 12px 30px; border-radius: 30px; font-weight: bold; transition: .3s; }
+    .btn:hover { background: #fff; transform: translateY(-3px); }
+
+    /* »Œ‘ùÂ« */
+    section { padding: 70px 0; }
+    .title { text-align: center; font-size: 1.8rem; color: #0b3d91; margin-bottom: 40px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
+    .card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,.08); transition: .3s; }
+    .card:hover { transform: translateY(-8px); }
+    .card img { width: 100%; height: 200px; object-fit: cover; background: #dde5f0; }
+    .card-body { padding: 20px; }
+    .card h3 { color: #0b3d91; margin-bottom: 8px; }
+
+    /* ÊÌéêÌùÂ« */
+    .features { background: #fff; }
+    .feature { text-align: center; padding: 20px; }
+    .feature .icon { font-size: 2.8rem; margin-bottom: 10px; }
+
+    /*  „«” */
+    .contact-box { background: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,.08); }
+    .contact-box p { margin-bottom: 12px; font-size: 1.05rem; }
+
+    footer { background: #08285e; color: #ccc; text-align: center; padding: 20px; }
+
+    /* œò„Â ‘‰«Ê—  „«” */
+    .float-call { position: fixed; bottom: 20px; left: 20px; background: #25d366; color: #fff; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.7rem; box-shadow: 0 4px 12px rgba(0,0,0,.3); }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.6rem; }
+      header .container { justify-content: center; }
+      nav a { margin: 0 6px; font-size: .9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="logo">?? ‰«„ ‘—ò </div>
+      <nav>
+        <a href="#products">„Õ’Ê·« </a>
+        <a href="#about">œ—»«—Â „«</a>
+        <a href="#contact"> „«”</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <h1> Ê·Ìœò‰‰œÂ  ÃÂÌ“«  ’‰⁄ Ì</h1>
+    <p>òÌ›Ì  »«·«° ﬁÌ„  „‰«”»° Œœ„«  Å” «“ ›—Ê‘</p>
+    <a href="#contact" class="btn">„‘«Ê—Â —«Ìê«‰</a>
+  </div>
+
+  <section id="products">
+    <div class="container">
+      <h2 class="title">„Õ’Ê·«  „«</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="product1.jpg" alt="„Õ’Ê· ?">
+          <div class="card-body">
+            <h3>„Õ’Ê· «Ê·</h3>
+            <p> Ê÷ÌÕ òÊ «Â œ—»«—Â „Õ’Ê· Ê ò«—»—œ ¬‰.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="product2.jpg" alt="„Õ’Ê· ?">
+          <div class="card-body">
+            <h3>„Õ’Ê· œÊ„</h3>
+            <p> Ê÷ÌÕ òÊ «Â œ—»«—Â „Õ’Ê· Ê ò«—»—œ ¬‰.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="product3.jpg" alt="„Õ’Ê· ?">
+          <div class="card-body">
+            <h3>„Õ’Ê· ”Ê„</h3>
+            <p> Ê÷ÌÕ òÊ «Â œ—»«—Â „Õ’Ê· Ê ò«—»—œ ¬‰.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="about">
+    <div class="container">
+      <h2 class="title">ç—« „«ø</h2>
+      <div class="grid">
+        <div class="feature"><div class="icon">??</div><h3>òÌ›Ì  ”«Œ </h3><p>«” ›«œÂ «“ »Â —Ì‰ „Ê«œ «Ê·ÌÂ</p></div>
+        <div class="feature"><div class="icon">??</div><h3>«—”«· »Â ”—«”— ò‘Ê—</h3><p> ÕÊÌ· ”—Ì⁄ Ê „ÿ„∆‰</p></div>
+        <div class="feature"><div class="icon">???</div><h3>Œœ„«  Å” «“ ›—Ê‘</h3><p>Å‘ Ì»«‰Ì Ê  √„Ì‰ ﬁÿ⁄« </p></div>
+        <div class="feature"><div class="icon">??</div><h3>ê«—«‰ Ì</h3><p>÷„«‰  òÌ›Ì  „Õ’Ê·« </p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2 class="title"> „«” »« „«</h2>
+      <div class="contact-box">
+        <p>??  ·›‰: <a href="tel:02100000000">???-????????</a></p>
+        <p>?? „Ê»«Ì·: <a href="tel:09120000000">????-???-????</a></p>
+        <p>?? ¬œ—”: ‘Â—° ŒÌ«»«‰° Å·«ò</p>
+        <p>?? ”«⁄  ò«—Ì: ‘‰»Â  « Å‰Ã‘‰»Â ?  « ??</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© ????  „«„Ì ÕﬁÊﬁ »—«Ì ‰«„ ‘—ò  „Õ›ÊŸ «” .</p>
+  </footer>
+
+  <a href="tel:09120000000" class="float-call" title=" „«”">??</a>
+
+</body>
+</html>
